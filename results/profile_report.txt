@@ -1,0 +1,58 @@
+         2114761 function calls (2108318 primitive calls) in 6.542 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1594 to 50 due to restriction <50>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       14    0.000    0.000   21.752    1.554 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\threading.py:1115(join)
+       14    0.000    0.000   21.752    1.554 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\threading.py:1153(_wait_for_tstate_lock)
+  169/125    0.001    0.000   21.749    0.174 {method 'acquire' of '_thread.lock' objects}
+      285    0.071    0.000   17.435    0.061 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:1894(_run_once)
+        3    0.000    0.000   11.959    3.986 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:648(run_until_complete)
+        3    0.000    0.000   11.958    3.986 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py:317(run_forever)
+     4723    0.025    0.000   11.656    0.002 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py:82(_run)
+     4723    0.025    0.000   11.619    0.002 {method 'run' of '_contextvars.Context' objects}
+        3    0.001    0.000   10.861    3.620 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:624(run_forever)
+        1    0.000    0.000    6.544    6.544 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:160(run)
+        1    0.000    0.000    6.543    6.543 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:61(__exit__)
+        1    0.000    0.000    6.543    6.543 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:64(close)
+        2    0.000    0.000    5.445    2.722 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:584(shutdown_default_executor)
+        2    0.000    0.000    5.439    2.720 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py:219(shutdown)
+        1    0.000    0.000    5.416    5.416 C:\Users\sc895\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:86(run)
+     3153    0.010    0.000    4.947    0.002 C:\Users\sc895\Project\REX\recursion\src\utils\profiler.py:93(invoke)
+     2978    0.003    0.000    4.895    0.002 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_client.py:1838(post)
+     2978    0.010    0.000    4.892    0.002 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_client.py:1485(request)
+     2978    0.015    0.000    4.571    0.002 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_client.py:1594(send)
+     2573    0.009    0.000    3.738    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_client.py:1645(_send_handling_auth)
+     2573    0.006    0.000    3.720    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_client.py:1679(_send_handling_redirects)
+     2573    0.017    0.000    3.712    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_client.py:1717(_send_single_request)
+     2573    0.029    0.000    3.521    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_transports\default.py:374(handle_async_request)
+     2573    0.063    0.000    3.440    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpcore\_async\connection_pool.py:199(handle_async_request)
+     1074    0.790    0.001    2.662    0.002 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpcore\_async\connection_pool.py:270(_assign_requests_to_connections)
+    21295    0.013    0.000    1.494    0.000 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpcore\_async\connection.py:187(has_expired)
+    20995    0.031    0.000    1.481    0.000 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpcore\_async\http11.py:274(has_expired)
+    15889    0.130    0.000    1.437    0.000 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpcore\_backends\anyio.py:82(get_extra_info)
+    15889    0.107    0.000    1.043    0.000 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\anyio\_core\_typedattr.py:58(extra)
+     3272    0.038    0.000    1.034    0.000 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpcore\_async\connection.py:69(handle_async_request)
+       22    0.000    0.000    1.016    0.046 C:\Users\sc895\Project\REX\recursion\src\utils\profiler.py:71(run_concurrent_load)
+        1    0.000    0.000    0.998    0.998 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_client.py:1353(__init__)
+        1    0.000    0.000    0.997    0.997 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_client.py:1432(_init_transport)
+        1    0.000    0.000    0.997    0.997 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_transports\default.py:280(__init__)
+    15889    0.401    0.000    0.872    0.000 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\anyio\abc\_sockets.py:147(extra_attributes)
+     2348    0.066    0.000    0.869    0.000 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpcore\_async\http11.py:65(handle_async_request)
+      605    0.008    0.000    0.811    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_models.py:974(aread)
+      805    0.018    0.000    0.801    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_models.py:982(aiter_bytes)
+      805    0.013    0.000    0.761    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_models.py:1037(aiter_raw)
+     94/5    0.004    0.000    0.644    0.129 <frozen importlib._bootstrap>:1349(_find_and_load)
+     93/4    0.004    0.000    0.643    0.161 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+     84/5    0.002    0.000    0.630    0.126 <frozen importlib._bootstrap>:911(_load_unlocked)
+     84/5    0.001    0.000    0.628    0.126 <frozen importlib._bootstrap_external>:988(exec_module)
+    182/9    0.000    0.000    0.618    0.069 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+    184/5    0.080    0.000    0.615    0.123 {built-in method builtins.exec}
+        1    0.001    0.001    0.594    0.594 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpcore\__init__.py:1(<module>)
+      405    0.003    0.000    0.548    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_models.py:1065(aclose)
+      405    0.004    0.000    0.540    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_client.py:179(aclose)
+      405    0.001    0.000    0.535    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpx\_transports\default.py:274(aclose)
+      405    0.009    0.000    0.533    0.001 C:\Users\sc895\AppData\Local\pypoetry\Cache\virtualenvs\rex-26BweBTX-py3.12\Lib\site-packages\httpcore\_async\connection_pool.py:409(aclose)
+
+

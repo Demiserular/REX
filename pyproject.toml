@@ -1,0 +1,40 @@
+[tool.poetry]
+name = "rex"
+version = "0.1.0"
+description = "A recursive AI system"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<4.0"
+fastapi = "*"
+uvicorn = "*"
+websockets = "*"
+aiohttp = "*"
+httpx = "*"
+ray = {extras = ["default"], version = "*"}
+litellm = "*"
+pydantic = "*"
+pydantic-settings = "*"
+sqlalchemy = "*"
+alembic = "*"
+chromadb = "*"
+redis = "*"
+python-dotenv = "*"
+locust = "^2.42.6"
+snakeviz = "^2.2.2"
+scalene = {version = "^1.5.55", markers = "python_version != '3.11.0'"}
+
+[tool.poetry.group.dev.dependencies]
+pytest = "*"
+pytest-asyncio = "*"
+pytest-cov = "*"
+mypy = "*"
+ruff = "*"
+black = "*"
+requests = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

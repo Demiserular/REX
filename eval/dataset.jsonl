@@ -1,0 +1,3 @@
+{"id":"smoke-1","prompt":"Explain why caching is useful in LLM fanout.","expects":{"min_answer_chars":20}}
+{"id":"smoke-2","prompt":"List two ways to handle rate limits in concurrent API calls.","expects":{"min_answer_chars":20}}
+{"id":"smoke-3","prompt":"Summarize what distributed tracing helps you debug.","expects":{"min_answer_chars":20}}

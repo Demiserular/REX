@@ -1,0 +1,22 @@
+{
+  "fanout_url": "http://127.0.0.1:8099",
+  "total_requests": 50,
+  "concurrency": 10,
+  "deadline_ms": 30000,
+  "model": "google/gemini-2.0-flash",
+  "elapsed_s": 6.506,
+  "rps": 7.685,
+  "ok": 50,
+  "errors": 0,
+  "status_counts": {
+    "200": 50
+  },
+  "latency_ms": {
+    "p50": 1078.77,
+    "p95": 2021.54,
+    "mean": 1177.67,
+    "min": 737.43,
+    "max": 2042.23
+  },
+  "timestamp": 1765738399
+}
